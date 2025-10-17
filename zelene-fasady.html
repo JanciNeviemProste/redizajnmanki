@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zelené fasády - Vertikálne záhrady | MANKI</title>
+    <meta name="description" content="Transformujte vašu budovu na živý ekosystém. Zelené fasády znižujú náklady o 30%, zlepšujú mikroklímu a zvyšujú hodnotu nehnuteľnosti. LEED a BREEAM certifikácie.">
+    <meta name="keywords" content="zelené fasády, living walls, vertikálne záhrady, hydroponické systémy, LEED, BREEAM, ESG, udržateľná architektúra">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Zelené fasády - Inovatívne riešenia pre modernú architektúru">
+    <meta property="og:description" content="Znížte náklady o 30%, získajte LEED/BREEAM body, zvýšte hodnotu nehnuteľnosti.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://manki.sk/zelene-fasady">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'manki-yellow': '#FFD700',
+                        'manki-green': '#4CAF50',
+                        'eco-green': '#2E7D32',
+                        'eco-light': '#66BB6A',
+                        'eco-pale': '#E8F5E9',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        html { scroll-behavior: smooth; }
+        .gradient-green { background: linear-gradient(135deg, #4CAF50, #2E7D32); }
+    </style>
+</head>
+<body class="font-sans text-gray-800">
+
+    <!-- Header (Same as homepage) -->
+    <header class="fixed top-0 w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-4">
+            <nav class="flex items-center justify-between h-16 lg:h-20">
+                <div class="flex items-center">
+                    <a href="/" class="text-2xl font-bold">
+                        <span class="text-manki-yellow">MAN</span><span class="text-manki-green">KI</span>
+                    </a>
+                </div>
+
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="/" class="hover:text-eco-green transition">Úvod</a>
+                    <a href="/#sluzby" class="hover:text-eco-green transition">Služby</a>
+                    <a href="/zelene-fasady.html" class="text-eco-green font-semibold">Zelené fasády</a>
+                    <a href="/#referencie" class="hover:text-eco-green transition">Referencie</a>
+                    <a href="/#kontakt" class="hover:text-eco-green transition">Kontakt</a>
+                </div>
+
+                <div class="hidden lg:block">
+                    <a href="#dopyt" class="bg-eco-green text-white px-6 py-3 rounded-lg hover:bg-eco-light transition">
+                        Získať cenovú ponuku
+                    </a>
+                </div>
+
+                <button class="lg:hidden" onclick="toggleMobileMenu()">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t">
+            <div class="container mx-auto px-4 py-4">
+                <a href="/" class="block py-2">Úvod</a>
+                <a href="/#sluzby" class="block py-2">Služby</a>
+                <a href="/zelene-fasady.html" class="block py-2 text-eco-green font-semibold">Zelené fasády</a>
+                <a href="/#kontakt" class="block py-2">Kontakt</a>
+                <a href="#dopyt" class="block mt-4 bg-eco-green text-white text-center py-3 rounded-lg">
+                    Získať cenovú ponuku
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-20 lg:pt-24 pb-16 gradient-green text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl">
+                <h1 class="text-4xl lg:text-6xl font-bold mb-6">
+                    Zelené fasády - Vertikálne záhrady pre modernú architektúru
+                </h1>
+                <p class="text-lg lg:text-xl mb-8 opacity-95">
+                    Transformujte vašu budovu na živý ekosystém. Znížte náklady, zlepšite mikroklímu
+                    a zvýšte hodnotu nehnuteľnosti s našimi certifikovanými zelenými fasádami.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#dopyt" class="bg-white text-eco-green px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition text-center">
+                        Získať cenovú ponuku
+                    </a>
+                    <a href="#kalkulacka" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-eco-green transition text-center">
+                        Spustiť kalkulačku
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="py-16 lg:py-24">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl lg:text-4xl font-bold mb-6">Čo sú zelené fasády?</h2>
+                <p class="text-lg text-gray-600 mb-8">
+                    Zelené fasády predstavujú inovatívny spôsob, ako integrovať prírodu do mestskej architektúry.
+                    Ide o systém vertikálneho pestovania rastlín priamo na fasáde budovy, ktorý prináša
+                    <strong>merateľné ekonomické, ekologické a estetické benefity</strong>.
+                </p>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-4 mb-12">
+                    <div class="bg-eco-pale rounded-lg p-4 text-center">
+                        <div class="text-2xl font-bold text-eco-green">30%</div>
+                        <div class="text-sm">úspora na energiách</div>
+                    </div>
+                    <div class="bg-eco-pale rounded-lg p-4 text-center">
+                        <div class="text-2xl font-bold text-eco-green">10-15 dB</div>
+                        <div class="text-sm">zníženie hluku</div>
+                    </div>
+                    <div class="bg-eco-pale rounded-lg p-4 text-center">
+                        <div class="text-2xl font-bold text-eco-green">+15 rokov</div>
+                        <div class="text-sm">životnosť fasády</div>
+                    </div>
+                    <div class="bg-eco-pale rounded-lg p-4 text-center">
+                        <div class="text-2xl font-bold text-eco-green">LEED/BREEAM</div>
+                        <div class="text-sm">certifikácie</div>
+                    </div>
+                    <div class="bg-eco-pale rounded-lg p-4 text-center">
+                        <div class="text-2xl font-bold text-eco-green">+5-15%</div>
+                        <div class="text-sm">hodnota budovy</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Systems -->
+    <section id="systemy" class="py-16 lg:py-24 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl lg:text-5xl font-bold mb-4">Naše systémy zelených fasád</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Ponúkame 4 typy systémov prispôsobené vašim potrebám a rozpočtu
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                <!-- Popínavé fasády -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="bg-gradient-to-r from-eco-green to-eco-light text-white p-6">
+                        <h3 class="text-2xl font-bold mb-2">🌿 Popínavé fasády</h3>
+                        <p class="text-3xl font-bold">45-80 €/m²</p>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">
+                            Najjednoduchší a najekonomickejší variant. Popínavé rastliny rastú zo zeme
+                            alebo nádob a postupne obrastajú konštrukcie.
+                        </p>
+                        <ul class="space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>Minimálna údržba (2× ročne)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>Životnosť 30+ rokov</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>ROI 5-7 rokov</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>Vhodné pre veľké plochy</span>
+                            </li>
+                        </ul>
+                        <p class="text-sm text-gray-500">
+                            <strong>Odporúčané rastliny:</strong> brečtan, pavinič, vistéria, zemolez
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Modulárne systémy -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="bg-gradient-to-r from-eco-green to-eco-light text-white p-6">
+                        <h3 class="text-2xl font-bold mb-2">🌱 Modulárne Living Walls</h3>
+                        <p class="text-3xl font-bold">250-400 €/m²</p>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">
+                            Moderné panely s integrovaným substrátom a závlahou. Okamžitý vizuálny efekt
+                            s možnosťou vytvárania vzorov.
+                        </p>
+                        <ul class="space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>Okamžitý efekt</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>Flexibilný dizajn</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>ROI 7-10 rokov</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>Vysoká diverzita rastlín</span>
+                            </li>
+                        </ul>
+                        <p class="text-sm text-gray-500">
+                            <strong>Odporúčané rastliny:</strong> trvalky, paprade, trávy, bylinky
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Hydroponické systémy -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="bg-gradient-to-r from-eco-green to-eco-light text-white p-6">
+                        <h3 class="text-2xl font-bold mb-2">💧 Hydroponické systémy</h3>
+                        <p class="text-3xl font-bold">400-600 €/m²</p>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">
+                            Technologicky najpokročilejšie riešenie. Rastliny rastú bez pôdy
+                            s automatickou závlahou a výživou.
+                        </p>
+                        <ul class="space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>Najrýchlejší rast</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>Celoročná zeleň</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>Úspora vody 70%</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>Smart monitoring</span>
+                            </li>
+                        </ul>
+                        <p class="text-sm text-gray-500">
+                            <strong>Ideálne pre:</strong> high-tech budovy, interiéry
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Hybridné riešenia -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <div class="bg-gradient-to-r from-eco-green to-eco-light text-white p-6">
+                        <h3 class="text-2xl font-bold mb-2">🔄 Hybridné riešenia</h3>
+                        <p class="text-3xl font-bold">150-300 €/m²</p>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">
+                            Kombinácia výhod rôznych systémov. Optimálny pomer cena/výkon
+                            s individuálnym návrhom.
+                        </p>
+                        <ul class="space-y-2 mb-4">
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>Najlepší pomer cena/výkon</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>Flexibilné riešenie</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>ROI 6-8 rokov</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-eco-green mr-2">✓</span>
+                                <span>Individuálny dizajn</span>
+                            </li>
+                        </ul>
+                        <p class="text-sm text-gray-500">
+                            <strong>Ideálne pre:</strong> developerské projekty
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#dopyt" class="bg-eco-green text-white px-8 py-4 rounded-lg font-semibold hover:bg-eco-light transition inline-block">
+                    Potrebujem poradiť s výberom →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="py-16 lg:py-24">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl lg:text-5xl font-bold mb-4">Prečo investovať do zelených fasád?</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Konkrétne čísla a merateľné výsledky pre vašu investíciu
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-eco-pale rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+                        💰
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Ekonomické benefity</h3>
+                    <ul class="text-left text-gray-600 space-y-2">
+                        <li>• Úspora 30% na energiách</li>
+                        <li>• ROI 5-10 rokov</li>
+                        <li>• +7-15% hodnota budovy</li>
+                        <li>• Nižšie náklady na údržbu</li>
+                    </ul>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-eco-pale rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+                        🌍
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Ekologický dopad</h3>
+                    <ul class="text-left text-gray-600 space-y-2">
+                        <li>• -50 kg CO₂/m²/rok</li>
+                        <li>• Filtrácia PM2.5 a NOx</li>
+                        <li>• +300% biodiverzita</li>
+                        <li>• Zníženie teploty -5°C</li>
+                    </ul>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-eco-pale rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+                        🏆
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Certifikácie</h3>
+                    <ul class="text-left text-gray-600 space-y-2">
+                        <li>• LEED: až 20 bodov</li>
+                        <li>• BREEAM: až 15% skóre</li>
+                        <li>• ESG rating A+</li>
+                        <li>• Zelené financovanie -1%</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator -->
+    <section id="kalkulacka" class="py-16 lg:py-24 bg-eco-pale">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl lg:text-5xl font-bold mb-4">Kalkulačka úspor</h2>
+                <p class="text-lg text-gray-600">
+                    Vypočítajte si orientačnú investíciu a návratnosť
+                </p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Plocha fasády (m²)</label>
+                        <input type="number" id="plocha" value="200" min="50" max="5000"
+                               class="w-full px-4 py-3 border rounded-lg" onchange="calculate()">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Typ systému</label>
+                        <select id="system" class="w-full px-4 py-3 border rounded-lg" onchange="calculate()">
+                            <option value="60">Popínavé (60 €/m²)</option>
+                            <option value="300" selected>Modulárne (300 €/m²)</option>
+                            <option value="500">Hydroponické (500 €/m²)</option>
+                            <option value="200">Hybridné (200 €/m²)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 rounded-lg p-6">
+                    <h3 class="text-lg font-semibold mb-4">Orientačná kalkulácia:</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between">
+                            <span>Investičné náklady:</span>
+                            <span class="font-bold text-2xl text-eco-green" id="investicia">60 000 €</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Ročná údržba:</span>
+                            <span id="udrzba">2 000 €/rok</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Úspora na energiách:</span>
+                            <span class="text-eco-green" id="uspora">3 600 €/rok</span>
+                        </div>
+                        <div class="flex justify-between border-t pt-3">
+                            <span class="font-semibold">Návratnosť investície:</span>
+                            <span class="font-bold text-xl" id="roi">8.3 rokov</span>
+                        </div>
+                    </div>
+
+                    <p class="text-sm text-gray-500 mt-4">
+                        * Orientačný výpočet. Pre presnú kalkuláciu vyžiadajte cenovú ponuku.
+                    </p>
+                </div>
+
+                <div class="text-center mt-8">
+                    <a href="#dopyt" class="bg-eco-green text-white px-8 py-4 rounded-lg font-semibold hover:bg-eco-light transition inline-block">
+                        Chcem presnú ponuku →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16 lg:py-24">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl lg:text-5xl font-bold mb-4">Často kladené otázky</h2>
+            </div>
+
+            <div class="space-y-4">
+                <details class="bg-white rounded-lg shadow p-6">
+                    <summary class="font-semibold cursor-pointer">Ako zelené fasády prežijú zimu?</summary>
+                    <p class="mt-4 text-gray-600">
+                        Používame mrazuvzdorné rastliny odolné do -25°C. Závlahový systém sa na zimu vypúšťa
+                        a konzervuje. Stálozelené druhy ako brečtan zostávajú zelené aj v zime.
+                    </p>
+                </details>
+
+                <details class="bg-white rounded-lg shadow p-6">
+                    <summary class="font-semibold cursor-pointer">Koľko vody spotrebuje zelená fasáda?</summary>
+                    <p class="mt-4 text-gray-600">
+                        Spotreba závisí od systému: 2-5 l/m²/deň v lete. Ročne cca 500-800 l/m²,
+                        čo je menej ako bežný trávnik. Možnosť využitia dažďovej vody.
+                    </p>
+                </details>
+
+                <details class="bg-white rounded-lg shadow p-6">
+                    <summary class="font-semibold cursor-pointer">Aká je návratnosť investície?</summary>
+                    <p class="mt-4 text-gray-600">
+                        Priemerne 5-10 rokov v závislosti od systému. Úspora 30% na energiách,
+                        zvýšenie hodnoty budovy o 7-15%, možné dotácie až 40%.
+                    </p>
+                </details>
+
+                <details class="bg-white rounded-lg shadow p-6">
+                    <summary class="font-semibold cursor-pointer">Potrebujem stavebné povolenie?</summary>
+                    <p class="mt-4 text-gray-600">
+                        Do 25 m² stačí ohlásenie, nad 25 m² je potrebné stavebné povolenie.
+                        Zabezpečíme všetky povolenia v cene projektu.
+                    </p>
+                </details>
+
+                <details class="bg-white rounded-lg shadow p-6">
+                    <summary class="font-semibold cursor-pointer">Koľko údržby vyžaduje?</summary>
+                    <p class="mt-4 text-gray-600">
+                        Popínavé: 2× ročne, Modulárne: 4-6× ročne, Hydroponické: mesačne.
+                        Ponúkame servisné balíky s garantovanou starostlivosťou.
+                    </p>
+                </details>
+            </div>
+
+            <div class="text-center mt-8">
+                <a href="#" class="text-eco-green font-semibold hover:text-eco-light transition">
+                    Zobraziť všetky otázky →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="dopyt" class="py-16 lg:py-24 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-2xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl lg:text-5xl font-bold mb-4">Získajte cenovú ponuku</h2>
+                <p class="text-lg text-gray-600">
+                    Odpovieme vám do 24 hodín. Prvá konzultácia je zdarma.
+                </p>
+            </div>
+
+            <form class="bg-white rounded-xl shadow-lg p-8">
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Meno a priezvisko *</label>
+                        <input type="text" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-eco-green" required>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Firma</label>
+                        <input type="text" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-eco-green">
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Email *</label>
+                        <input type="email" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-eco-green" required>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Telefón *</label>
+                        <input type="tel" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-eco-green" required>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Typ budovy</label>
+                        <select class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-eco-green">
+                            <option>Administratívna budova</option>
+                            <option>Bytový komplex</option>
+                            <option>Priemyselný objekt</option>
+                            <option>Verejná budova</option>
+                            <option>Iné</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-2">Orientačná plocha (m²)</label>
+                        <input type="number" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-eco-green">
+                    </div>
+                </div>
+
+                <div class="mb-6">
+                    <label class="block text-sm font-medium mb-2">Preferovaný systém</label>
+                    <select class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-eco-green">
+                        <option>Ešte neviem, potrebujem poradiť</option>
+                        <option>Popínavé fasády</option>
+                        <option>Modulárne Living Walls</option>
+                        <option>Hydroponické systémy</option>
+                        <option>Hybridné riešenia</option>
+                    </select>
+                </div>
+
+                <div class="mb-6">
+                    <label class="block text-sm font-medium mb-2">Správa</label>
+                    <textarea rows="4" class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-eco-green"
+                              placeholder="Popíšte váš projekt, špecifické požiadavky alebo otázky..."></textarea>
+                </div>
+
+                <div class="mb-6">
+                    <label class="flex items-center">
+                        <input type="checkbox" class="mr-2" required>
+                        <span class="text-sm">Súhlasím so spracovaním osobných údajov</span>
+                    </label>
+                </div>
+
+                <button type="submit" class="w-full bg-eco-green text-white py-4 rounded-lg font-semibold hover:bg-eco-light transition">
+                    Odoslať dopyt
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-16 lg:py-24 gradient-green text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl lg:text-5xl font-bold mb-6">Transformujte vašu budovu na zelenú oázu</h2>
+            <p class="text-lg lg:text-xl mb-8 max-w-2xl mx-auto">
+                Pridajte sa k stovkám spokojných klientov, ktorí už využívajú benefity zelených fasád.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:+421905XXXXXX" class="bg-white text-eco-green px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition">
+                    📞 +421 905 XXX XXX
+                </a>
+                <a href="mailto:zelene.fasady@manki.sk" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-eco-green transition">
+                    📧 zelene.fasady@manki.sk
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as homepage) -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4">
+                        <span class="text-manki-yellow">MAN</span><span class="text-manki-green">KI</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        Váš partner pre výškové práce a zelené fasády od roku 2008.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Zelené fasády</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#systemy" class="hover:text-white transition">Systémy</a></li>
+                        <li><a href="#kalkulacka" class="hover:text-white transition">Kalkulačka</a></li>
+                        <li><a href="#" class="hover:text-white transition">Realizácie</a></li>
+                        <li><a href="#" class="hover:text-white transition">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Spoločnosť</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="/" class="hover:text-white transition">Domov</a></li>
+                        <li><a href="/#sluzby" class="hover:text-white transition">Služby</a></li>
+                        <li><a href="/#o-nas" class="hover:text-white transition">O nás</a></li>
+                        <li><a href="/#kontakt" class="hover:text-white transition">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-4">Kontakt</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li>📞 +421 905 XXX XXX</li>
+                        <li>📧 info@manki.sk</li>
+                        <li>📍 Vysokoškolákov 8, Žilina</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm text-gray-400">
+                <p>&copy; 2024 MANKI s.r.o. Všetky práva vyhradené.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        function calculate() {
+            const plocha = parseInt(document.getElementById('plocha').value);
+            const cenaM2 = parseInt(document.getElementById('system').value);
+
+            const investicia = plocha * cenaM2;
+            const udrzba = plocha * 10;
+            const uspora = plocha * 18;
+            const roi = investicia / uspora;
+
+            document.getElementById('investicia').textContent = investicia.toLocaleString('sk-SK') + ' €';
+            document.getElementById('udrzba').textContent = udrzba.toLocaleString('sk-SK') + ' €/rok';
+            document.getElementById('uspora').textContent = uspora.toLocaleString('sk-SK') + ' €/rok';
+            document.getElementById('roi').textContent = roi.toFixed(1) + ' rokov';
+        }
+    </script>
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+</body>
+</html>

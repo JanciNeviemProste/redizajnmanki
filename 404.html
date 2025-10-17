@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Stránka nenájdená | MANKI</title>
+    <meta name="description" content="Ospravedlňujeme sa, ale požadovaná stránka nebola nájdená.">
+    <meta name="robots" content="noindex, nofollow">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'manki-yellow': '#FFD700',
+                        'manki-green': '#4CAF50',
+                        'eco-green': '#2E7D32',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        .gradient-green { background: linear-gradient(135deg, #4CAF50, #2E7D32); }
+    </style>
+</head>
+<body class="font-sans text-gray-800 min-h-screen flex items-center justify-center gradient-green">
+
+    <div class="container mx-auto px-4">
+        <div class="max-w-2xl mx-auto text-center text-white">
+
+            <!-- 404 Number -->
+            <div class="mb-8">
+                <span class="text-9xl font-bold opacity-20">404</span>
+            </div>
+
+            <!-- Logo -->
+            <div class="text-4xl font-bold mb-6">
+                <span class="text-manki-yellow">MAN</span><span class="text-white">KI</span>
+            </div>
+
+            <!-- Message -->
+            <h1 class="text-3xl lg:text-5xl font-bold mb-4">
+                Ups! Stránka nenájdená
+            </h1>
+
+            <p class="text-lg lg:text-xl mb-8 opacity-95">
+                Zdá sa, že stránka, ktorú hľadáte, neexistuje alebo bola presunutá.
+                Nebojte sa, pomôžeme vám nájsť správnu cestu.
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="/" class="bg-white text-eco-green px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition">
+                    ← Späť na hlavnú stránku
+                </a>
+                <a href="/zelene-fasady.html" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-eco-green transition">
+                    Objavte zelené fasády
+                </a>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="mt-16">
+                <p class="mb-4 opacity-90">Možno hľadáte:</p>
+                <div class="flex flex-wrap gap-4 justify-center">
+                    <a href="/#sluzby" class="text-white hover:text-manki-yellow transition">Naše služby</a>
+                    <span class="opacity-50">•</span>
+                    <a href="/zelene-fasady.html" class="text-white hover:text-manki-yellow transition">Zelené fasády</a>
+                    <span class="opacity-50">•</span>
+                    <a href="/#cenova-ponuka" class="text-white hover:text-manki-yellow transition">Cenová ponuka</a>
+                    <span class="opacity-50">•</span>
+                    <a href="/#kontakt" class="text-white hover:text-manki-yellow transition">Kontakt</a>
+                </div>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="mt-16 pt-8 border-t border-white/20">
+                <p class="opacity-90 mb-4">Potrebujete pomoc?</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center text-sm">
+                    <a href="tel:+421905XXXXXX" class="text-white hover:text-manki-yellow transition">
+                        📞 +421 905 XXX XXX
+                    </a>
+                    <span class="hidden sm:block opacity-50">•</span>
+                    <a href="mailto:info@manki.sk" class="text-white hover:text-manki-yellow transition">
+                        📧 info@manki.sk
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // Redirect to homepage after 10 seconds
+        setTimeout(function() {
+            // Uncomment if you want automatic redirect
+            // window.location.href = '/';
+        }, 10000);
+    </script>
+
+</body>
+</html>
